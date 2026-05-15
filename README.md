@@ -57,7 +57,7 @@ I am a technically-grounded professional with a unique blend of **Data Intellige
 
 * **LinkedIn:** https://www.linkedin.com/in/itumeleng-gloria-a8267b349
 * **Email:** tumishabangu12@gmail.com
-* **Portfolio:**
+* **Portfolio:** https://960f7ff8.mydala.app/
 
 ---
 
